@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0c0f">
+  <title>EduMax – إيديو ماكس</title>
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-home><img class="brand-logo" src="logo.png" alt="EduMax"><span>Edu<span class="gold">Max</span><small>STUDY · LEARN · EXCEL</small></span></a>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="تغيير المظهر" title="Light / Dark mode"><span id="themeIcon">☼</span></button>
+      <button class="profile-chip" id="profileOpen"><span class="avatar tiny" id="headerAvatar">A</span><span id="headerName">ضيف</span></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="view active" id="authView">
+      <div class="auth-card">
+        <img class="auth-logo" src="logo.png" alt="EduMax">
+        <h1>Edu<span class="gold">Max</span> – إيديو ماكس</h1>
+        <div class="auth-tabs"><button class="active" data-auth="register">حساب جديد</button><button data-auth="login">تسجيل دخول</button></div>
+        <label>اسم المستخدم<input id="authUser" maxlength="20" autocomplete="username" placeholder="مثلاً: ahmed_2026"></label>
+        <small id="userHint"></small>
+        <label>كلمة المرور<input id="authPass" type="password" autocomplete="current-password" placeholder="6 أحرف على الأقل"></label>
+        <button class="gold-btn full" id="authSubmit">إنشاء الحساب</button>
+        <p class="hint">اسم المستخدم فريد: لو اخترته محدش غيرك هيقدر يستخدمه.</p>
+      </div>
+    </section>
+
+    <section class="view" id="homeView">
+      <div class="hero">
+        <div class="eyebrow"><span class="pulse"></span> YOUR PERSONAL STUDY SPACE</div>
+        <h1>كل دقيقة بتذاكرها،<br><span class="gold">بتقرّبك من هدفك.</span></h1>
+        <p>اختار صفك وابدأ رحلتك. ذاكر، اجمع نقاط، وتابع ترتيبك وسط الطلاب.</p>
+        <div class="hero-line"><span></span><small>اختر صفك الدراسي</small><span></span></div>
+      </div>
+      <div class="grade-grid">
+        <button class="grade-card" data-grade="الصف الأول الإعدادي"><span class="grade-index">01</span><span class="grade-icon">Ⅰ</span><strong>الصف الأول الإعدادي</strong><small>FIRST PREP</small><span class="card-arrow">↗</span></button>
+        <button class="grade-card" data-grade="الصف الثاني الإعدادي"><span class="grade-index">02</span><span class="grade-icon">Ⅱ</span><strong>الصف الثاني الإعدادي</strong><small>SECOND PREP</small><span class="card-arrow">↗</span></button>
+        <button class="grade-card" data-grade="الصف الثالث الإعدادي"><span class="grade-index">03</span><span class="grade-icon">Ⅲ</span><strong>الصف الثالث الإعدادي</strong><small>THIRD PREP</small><span class="card-arrow">↗</span></button>
+        <button class="grade-card" data-grade="أولى ثانوي"><span class="grade-index">04</span><span class="grade-icon">Ⅰ</span><strong>أولى ثانوي</strong><small>FIRST SECONDARY</small><span class="card-arrow">↗</span></button>
+        <button class="grade-card featured" data-grade="تانية ثانوي"><span class="grade-index">05</span><span class="grade-icon">Ⅱ</span><strong>تانية ثانوي</strong><small>SECOND SECONDARY</small><span class="card-arrow">↗</span></button>
+        <button class="grade-card" data-grade="تالتة ثانوي"><span class="grade-index">06</span><span class="grade-icon">Ⅲ</span><strong>تالتة ثانوي</strong><small>THIRD SECONDARY</small><span class="card-arrow">↗</span></button>
+      </div>
+      <div class="home-bottom"><span>BUILT FOR CONSISTENCY</span><span>01 — 06</span></div>
+    </section>
+
+    <section class="view" id="systemView">
+      <button class="back-link" data-back-home>← الرجوع لاختيار الصف</button>
+      <div class="page-heading"><div class="eyebrow">SECONDARY / STUDY TRACK</div><h1>أهلاً بيك في <span class="gold" id="systemGradeTitle">تانية ثانوي</span></h1><p>اختار نظام دراستك عشان نجهزلك المساحة المناسبة.</p></div>
+      <div class="track-grid">
+        <button class="track-card" data-track="ثانوي عادي"><span class="track-symbol">01</span><h2>ثانوي عادي</h2><p>المواد والكتب ونظام مذاكرة الثانوي العام.</p><span class="track-cta">دخول النظام <b>↗</b></span></button>
+        <button class="track-card gold-track" data-track="باكالوريا"><span class="track-symbol">02</span><h2>باكالوريا</h2><p>ذاكر بنظام الجلسات واجمع النقاط ونافس زملاءك.</p><span class="track-cta">دخول النظام <b>↗</b></span></button>
+      </div>
+    </section>
+
+    <section class="view" id="dashboardView">
+      <aside class="sidebar">
+        <div class="side-user"><div class="avatar" id="sideAvatar">A</div><div><strong id="sideName">ضيف</strong><small id="sideGrade">تانية ثانوي</small></div></div>
+        <nav>
+          <button class="nav-item active" data-tab="overview"><span>⌂</span> الرئيسية</button>
+          <button class="nav-item" data-tab="subjects"><span>▤</span> المواد وملفات PDF</button>
+          <button class="nav-item" data-tab="timer"><span>◷</span> جلسة مذاكرة</button>
+          <button class="nav-item" data-tab="leaderboard"><span>♛</span> نقاطي والترتيب</button>
+        </nav>
+        <div class="sidebar-bottom"><span class="mini-dot"></span> KEEP MOVING FORWARD</div>
+      </aside>
+      <div class="dashboard-content">
+        <div class="dash-top"><div><div class="eyebrow" id="dashTrack">STUDY SPACE</div><h1 id="dashTitle">مساحتك الدراسية</h1></div><button class="outline-btn" id="switchGrade">تغيير الصف</button></div>
+        <div class="tab-panel active" id="overviewTab">
+          <div class="welcome-card"><div><span class="eyebrow">YOUR PROGRESS</span><h2>أهلاً بعودتك، <span class="gold" id="welcomeName">طالب</span></h2><p>الاستمرارية أهم من عدد الساعات. ابدأ جلسة جديدة النهارده.</p><button class="gold-btn" data-jump="timer">ابدأ المذاكرة <span>↗</span></button></div><img class="welcome-logo" src="logo.png" alt=""></div>
+          <div class="stats-grid"><div class="stat-card"><small>إجمالي نقاطك</small><strong id="pointsStat">0</strong><span>POINTS</span></div><div class="stat-card"><small>جلسات مكتملة</small><strong id="sessionsStat">0</strong><span>SESSIONS</span></div><div class="stat-card"><small>وقت المذاكرة</small><strong id="minutesStat">0</strong><span>MINUTES</span></div></div>
+          <div class="section-head"><div><span class="eyebrow">QUICK ACCESS</span><h2>ابدأ من هنا</h2></div></div>
+          <div class="quick-grid"><button class="quick-card" data-jump="subjects"><span>▤</span><b>مكتبة المواد</b><small>افتح كتبك ومذكراتك</small></button><button class="quick-card" data-jump="leaderboard"><span>♛</span><b>لوحة المتصدرين</b><small>شوف ترتيبك بين الطلاب</small></button></div>
+        </div>
+
+        <div class="tab-panel" id="subjectsTab">
+          <div class="section-head"><div><span class="eyebrow">YOUR LIBRARY</span><h2>المواد الدراسية</h2><p>اختار مادة لعرض ملفات المنهج الخاصة بيها.</p></div><button class="gold-btn small" id="addSubjectBtn">+ إضافة مادة</button></div>
+          <div class="subject-layout"><div class="subject-list" id="subjectList"></div><div class="pdf-panel"><div class="pdf-empty" id="pdfEmpty"><span>▤</span><h3>مكتبة المادة</h3><p>اختار مادة من القائمة أو أضف ملفات PDF للمنهج.</p></div><div id="pdfContent" hidden><div class="pdf-head"><div><span class="eyebrow">SUBJECT FILES</span><h3 id="selectedSubjectTitle"></h3></div><label class="upload-btn">+ رفع PDF<input type="file" id="pdfUpload" accept="application/pdf" hidden></label></div><div id="pdfList" class="pdf-list"></div></div><div id="pdfViewer" class="pdf-view" hidden></div></div></div>
+          <p class="hint">ملفات PDF مؤقتة حالياً وبتتمسح لما تقفل الصفحة (رفعها على السيرفر في التحديث الجاي).</p>
+        </div>
+
+        <div class="tab-panel" id="timerTab">
+          <div class="timer-wrap"><span class="eyebrow">DEEP FOCUS SESSION</span><h2>وقت التركيز</h2><p>زوّد أو قلّل وقتك 5 دقائق في كل مرة.</p>
+            <div class="timer-ring" id="timerRing"><div class="timer-inner"><small id="timerState">READY TO FOCUS</small><strong id="timerDisplay">30:00</strong><span id="timerTarget">جلسة 30 دقيقة</span></div></div>
+            <div class="timer-controls"><button class="outline-btn" id="minusFive">− 5 دقائق</button><button class="gold-btn" id="timerStart">ابدأ الجلسة</button><button class="outline-btn" id="plusFive">+ 5 دقائق</button></div>
+            <div class="timer-note"><span>★</span> كل 5 دقائق مكتملة = نقطة واحدة تضاف لرصيدك.</div>
+            <button class="text-btn" id="resetTimer">إعادة ضبط المؤقت</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="leaderboardTab">
+          <div class="section-head"><div><span class="eyebrow">THE LEADERBOARD</span><h2>نقاطي وترتيبي</h2><p>المنافسة على الالتزام والاستمرارية.</p></div></div>
+          <div class="my-rank-card"><div class="avatar large" id="rankAvatar">A</div><div class="rank-user"><strong id="rankName">ضيف</strong><small id="rankGrade">طالب</small></div><div class="rank-score"><strong id="rankPoints">0</strong><small>نقطة</small></div><div class="rank-position"><small>ترتيبك</small><strong id="rankPosition">#11</strong></div></div>
+          <div class="leaderboard-head"><h3>أفضل الطلاب</h3><span>TOP 10</span></div><div class="leaderboard-list" id="leaderboardList"></div>
+          <p class="hint">الترتيب حقيقي بين الطلاب المسجلين، والكل بيبدأ من صفر.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="profileModal"><div class="modal"><button class="modal-close" data-close>×</button><span class="eyebrow">YOUR PROFILE</span><h2>ملفك الشخصي</h2><div class="profile-pic"><div class="avatar large" id="profileAvatar">A</div><label class="upload-btn">اختار صورة البروفايل<input type="file" id="avatarUpload" accept="image/png,image/jpeg,image/webp,image/gif" hidden></label></div><p class="hint">PNG أو JPG أو WEBP بحد أقصى 2 ميجا.</p><button class="outline-btn full-w" id="logoutBtn">تسجيل الخروج</button></div></div>
+  <div class="modal-backdrop" id="subjectModal"><div class="modal"><button class="modal-close" data-close>×</button><span class="eyebrow">NEW SUBJECT</span><h2>إضافة مادة</h2><label>اسم المادة<input id="newSubjectName" maxlength="35" placeholder="مثلاً: اللغة العربية"></label><button class="gold-btn full" id="saveSubject">إضافة المادة</button></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+  <script src="extras.js"></script>
+</body>
+</html>
